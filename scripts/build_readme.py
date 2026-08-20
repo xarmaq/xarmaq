@@ -125,6 +125,9 @@ def replace(text: str, marker: str, body: str) -> str:
 
 
 def main() -> int:
+    if not os.path.exists(README):
+        print(f"{README} does not exist yet — nothing to do")
+        return 0
     with open(README, encoding="utf-8") as fh:
         original = fh.read()
     updated = replace(original, "projects", projects())
