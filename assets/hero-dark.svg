@@ -1,0 +1,65 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sviatoslav Akimov — I build AI products end to end">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#131A2B"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 40) scale(460)">
+      <stop stop-color="#06B6D4" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1040 300) scale(480)">
+      <stop stop-color="#7C3AED" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="72" y1="0" x2="640" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#06B6D4"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.6" cy="1.6" r="1.6" fill="#FFFFFF" fill-opacity="0.055"/>
+    </pattern>
+    <clipPath id="round"><rect width="1200" height="300" rx="26"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#dots)"/>
+    <rect width="1200" height="300" fill="url(#glowA)" opacity="0.95">
+      <animate attributeName="opacity" values="0.95;0.6;0.95" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    <rect width="1200" height="300" fill="url(#glowB)" opacity="0.8">
+      <animate attributeName="opacity" values="0.8;1;0.8" dur="11s" repeatCount="indefinite"/>
+    </rect>
+
+    <rect x="72" y="52" width="56" height="3" rx="1.5" fill="url(#accent)"/>
+
+    <text x="72" y="126" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="-1.4" fill="#F8FAFC">Sviatoslav Akimov</text>
+    <text x="74" y="170" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" fill="#8FA3BF">I build AI products end to end — product, interface, backend, deploy.</text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="14" fill="#CBD5E1">
+      <rect x="72"  y="206" width="120" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.06" stroke="#06B6D4" stroke-opacity="0.35"/>
+      <text x="132" y="228" text-anchor="middle">AI agents</text>
+      <rect x="204" y="206" width="116" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.06" stroke="#7C3AED" stroke-opacity="0.35"/>
+      <text x="262" y="228" text-anchor="middle">LLM apps</text>
+      <rect x="332" y="206" width="128" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.06" stroke="#06B6D4" stroke-opacity="0.35"/>
+      <text x="396" y="228" text-anchor="middle">automation</text>
+      <rect x="472" y="206" width="196" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.06" stroke="#7C3AED" stroke-opacity="0.35"/>
+      <text x="570" y="228" text-anchor="middle">TypeScript · Python</text>
+    </g>
+
+    <text x="1128" y="70" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="15" fill="#5C7089">xarmaq.tech</text>
+
+    <g stroke="#06B6D4" stroke-opacity="0.25" fill="none">
+      <circle cx="1010" cy="176" r="86"/>
+      <circle cx="1010" cy="176" r="54" stroke="#7C3AED" stroke-opacity="0.3"/>
+      <circle cx="1010" cy="176" r="22" stroke="#06B6D4" stroke-opacity="0.4"/>
+    </g>
+    <circle cx="1096" cy="176" r="5" fill="#06B6D4">
+      <animateTransform attributeName="transform" type="rotate" from="0 1010 176" to="360 1010 176" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1064" cy="176" r="3.5" fill="#7C3AED">
+      <animateTransform attributeName="transform" type="rotate" from="360 1010 176" to="0 1010 176" dur="9s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
