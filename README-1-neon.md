@@ -73,8 +73,8 @@ motto:     "make it work → make it right → make it beautiful"
 
 <div align="center">
 
-<a href="https://github.com/xarmaq/solar-compare"><img src="https://github-readme-stats.vercel.app/api/pin/?username=xarmaq&repo=solar-compare&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=06B6D4" alt="solar-compare" /></a>
-<a href="https://github.com/xarmaq/eblannft"><img src="https://github-readme-stats.vercel.app/api/pin/?username=xarmaq&repo=eblannft&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=06B6D4" alt="eblannft" /></a>
+<a href="https://github.com/xarmaq/eblannft-beta"><img src="https://github-readme-stats.vercel.app/api/pin/?username=xarmaq&repo=eblannft-beta&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=06B6D4" alt="eblannft-beta" /></a>
+<a href="https://github.com/xarmaq/democracy"><img src="https://github-readme-stats.vercel.app/api/pin/?username=xarmaq&repo=democracy&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=06B6D4" alt="democracy" /></a>
 
 </div>
 

@@ -41,10 +41,11 @@ than a clever prompt.
 
 | Project | What it is | Stack |
 |:--|:--|:--|
-| [**solar-compare**](https://github.com/xarmaq/solar-compare) | Comparison tool for solar setups | TypeScript |
-| [**eblannft**](https://github.com/xarmaq/eblannft) | NFT plugin with VPS sync | Python |
+| [**eblannft-beta**](https://github.com/xarmaq/eblannft-beta) | NFT plugin with VPS sync | Python |
 | [**democracy**](https://github.com/xarmaq/democracy) | Web experiment | CSS |
 | [**agent**](https://github.com/xarmaq/agent) | Agent playground | CSS |
+
+<sub>A few more things live in private repos.</sub>
 
 ---
 

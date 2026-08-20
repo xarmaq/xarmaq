@@ -94,14 +94,14 @@ Agents · RAG · evals · pipelines
 <tr>
 <td width="50%" valign="top">
 
-**[solar-compare](https://github.com/xarmaq/solar-compare)** · `TypeScript`
-> Compare solar setups without a spreadsheet. Data in, clear answer out.
+**[eblannft-beta](https://github.com/xarmaq/eblannft-beta)** · `Python`
+> NFT plugin with VPS sync. Small tool, real users.
 
 </td>
 <td width="50%" valign="top">
 
-**[eblannft](https://github.com/xarmaq/eblannft)** · `Python`
-> NFT plugin with VPS sync. Small tool, real users, ⭐ earned.
+**[agent](https://github.com/xarmaq/agent)** · `CSS`
+> Playground where the agent ideas get tested first.
 
 </td>
 </tr>
@@ -114,8 +114,8 @@ Agents · RAG · evals · pipelines
 </td>
 <td width="50%" valign="top">
 
-**[agent](https://github.com/xarmaq/agent)** · `CSS`
-> Playground where the agent ideas get tested first.
+**Private work** · `TypeScript, Python`
+> Client and product work that isn't public yet — happy to walk through it.
 
 </td>
 </tr>

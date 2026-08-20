@@ -41,10 +41,10 @@ xarmaq@dev:~$ cat ./stack.json
 xarmaq@dev:~$ ls -la ./projects
 ```
 ```
-drwxr-xr-x  solar-compare/    TypeScript   solar setup comparison tool
-drwxr-xr-x  eblannft/         Python       NFT plugin, VPS-synced
+drwxr-xr-x  eblannft-beta/    Python       NFT plugin, VPS-synced
 drwxr-xr-x  democracy/        CSS          web experiment
 drwxr-xr-x  agent/            CSS          agent playground
+drwx------  private/          TS, Python   ask me about these
 -rw-r--r--  next-thing.md     ???          in progress
 ```
 
