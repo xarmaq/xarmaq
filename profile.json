@@ -1,0 +1,59 @@
+{
+  "user": "xarmaq",
+  "name": "Sviatoslav Akimov",
+  "role": "Systems & product engineer",
+  "line": "From the byte on the wire to the pixel on the screen.",
+  "projects": [
+    {
+      "repo": "Jarvis",
+      "tagline": "Local voice assistant for Windows: hears you, sees the screen, clicks, types and answers out loud. Nothing leaves the PC.",
+      "metric_icon": "zap",
+      "metric": "50 ms voice to action",
+      "topics": ["python", "tauri", "ollama"]
+    },
+    {
+      "repo": "airbose",
+      "tagline": "Android companion for Bose NC 700, speaking their reverse-engineered BMAP protocol over Bluetooth RFCOMM.",
+      "metric_icon": "beaker",
+      "metric": "49 protocol tests",
+      "topics": ["kotlin", "compose", "bluetooth"]
+    },
+    {
+      "repo": "Pointr",
+      "tagline": "Your phone as a trackpad, keyboard and slide remote for Windows, with ECDH + PIN pairing over the LAN.",
+      "metric_icon": "zap",
+      "metric": "26 B signed UDP packets",
+      "topics": ["kotlin", "dotnet", "networking"]
+    },
+    {
+      "repo": "typefast",
+      "tagline": "Adaptive touch-typing trainer with wireframe 3D hands. Learns your slow letter pairs and drills them.",
+      "metric_icon": "cpu",
+      "metric": "3.7× more drills on weak pairs",
+      "topics": ["rust", "gamedev", "3d"]
+    },
+    {
+      "repo": "boc-next",
+      "tagline": "A calmer Bank of Cyprus app with an assistant that prepares payments you approve.",
+      "metric_icon": "rocket",
+      "metric": "live PSD2 sandbox",
+      "topics": ["kotlin", "fintech", "hackathon"]
+    }
+  ],
+  "stats": [
+    ["beaker", "Protocol tests (airbose)", "49"],
+    ["zap", "Reflex latency (Jarvis)", "~50 ms"],
+    ["history", "Speech-to-text (Jarvis)", "4.1 % WER"]
+  ],
+  "toolbox": [
+    {"group": "Android", "items": [["kotlin", "Kotlin"], ["jetpackcompose", "Compose"], ["android", "Android SDK"]]},
+    {"group": "Protocols", "items": [["bluetooth", "RFCOMM · BMAP"], [null, "UDP · TCP"], [null, "ECDH · HMAC"]]},
+    {"group": "Desktop", "items": [["dotnet", ".NET 8"], ["tauri", "Tauri"], ["react", "React"], ["typescript", "TypeScript"]]},
+    {"group": "On-device AI", "items": [["python", "Python"], ["ollama", "Ollama"], [null, "Qwen · GigaAM"]]},
+    {"group": "Graphics & CI", "items": [["rust", "Rust"], [null, "macroquad"], ["githubactions", "Actions"]]}
+  ],
+  "brand_colors": {"kotlin": "#7F52FF", "jetpackcompose": "#4285F4", "android": "#3DDC84", "bluetooth": "#0082FC",
+                   "dotnet": "#512BD4", "tauri": "#24C8D8", "react": "#61DAFB", "typescript": "#3178C6",
+                   "python": "#3776AB", "githubactions": "#2088FF"},
+  "exclude_languages": ["HTML", "CSS"]
+}
