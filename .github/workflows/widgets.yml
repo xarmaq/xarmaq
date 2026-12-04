@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [profile.json, build.py]
+    paths: [profile.json, build.py, .github/workflows/widgets.yml]
 
 permissions:
   contents: write
@@ -22,6 +22,12 @@ jobs:
       - run: python build.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake-light.svg?palette=github-light
+            assets/snake-dark.svg?palette=github-dark
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"

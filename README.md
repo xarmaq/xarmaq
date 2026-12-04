@@ -6,6 +6,8 @@ I build the whole stack of a product: the reverse-engineered protocol, the nativ
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" /><img src="assets/stats-light.svg" width="49%" alt="Engineering stats" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg" /><img src="assets/languages-light.svg" width="49%" alt="Most used languages" /></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" /><img src="assets/snake-light.svg" width="100%" alt="Snake eating my contribution graph" /></picture>
+
 ### 📌 Projects
 
 <a href="https://github.com/xarmaq/Jarvis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pin-jarvis-dark.svg" /><img src="assets/pin-jarvis-light.svg" width="49%" alt="Jarvis: local voice assistant for Windows" /></picture></a> <a href="https://github.com/xarmaq/airbose"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pin-airbose-dark.svg" /><img src="assets/pin-airbose-light.svg" width="49%" alt="airbose: Android companion for Bose NC 700" /></picture></a>
